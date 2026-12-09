@@ -5,7 +5,7 @@ Proyek ini dikembangkan untuk memenuhi tugas kelompok Minggu Ke-9 & 10[cite: 2] 
 ---
 
 ## 📋 Deskripsi Proyek
-Menganalisis pola PM2.5, perubahan kualitas udara, dan hubungan polusi dengan kondisi cuaca[cite: 1]. Model machine learning bertugas memprediksi konsentrasi PM2.5 pada hari berikutnya, sedangkan dashboard interaktif menunjukkan wilayah dengan tingkat polusi tinggi, tren, dan prediksi risiko[cite: 1]. 
+AirGuard menganalisis pola dan perubahan kualitas udara PM2.5 di 119 kabupaten/kota Pulau Jawa, termasuk tren musiman dan episode polusi tinggi. Model machine learning mengklasifikasikan tingkat risiko PM2.5 hari berikutnya ke dalam tiga kelas, yaitu Baik, Sedang, dan Tidak Sehat, bukan memprediksi nilai konsentrasi secara langsung. Dashboard interaktif menampilkan peta wilayah berisiko tinggi, tren PM2.5 aktual, peluang setiap kelas risiko, serta hasil evaluasi model. Variabel cuaca belum digunakan dalam pemodelan dan menjadi arah pengembangan berikutnya.
 
 **Nilai Proyek:** Kombinasi *machine learning*, analisis temporal, peta interaktif, dan informasi yang mudah dipahami masyarakat[cite: 1].
 
